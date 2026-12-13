@@ -1,0 +1,52 @@
+@media (min-width: 768px) {
+  .try-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 992px) {
+  .recipe-row {
+    height: 750px;
+  }
+
+  .recipe-details {
+    padding: 40px;
+  }
+
+  .recipe-body {
+    min-height: 680px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .recipe-title {
+    font-size: 24px;
+    line-height: 32px;
+  }
+
+  .recipe-desc {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .recipe-tabs .nav-link {
+    font-size: 12px;
+  }
+
+  .warn-title {
+    font-size: 14px;
+  }
+
+  .warn-text {
+    font-size: 12px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+  }
+
+  .stat-value {
+    font-size: 16px;
+  }
+}
